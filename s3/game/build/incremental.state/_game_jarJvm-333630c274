@@ -1,0 +1,26 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {
+        "inputDirsDestPaths": "[., .]",
+        "jarConfig": "{\"mainClassFqn\":\"MainKt\"}",
+        "outputJarPath": "C:\\PG\\s3\\game\\build\\tasks\\_game_jarJvm\\game-jvm.jar"
+    },
+    "inputFiles": [
+        "C:\\PG\\s3\\game\\build\\artifacts\\CompiledJvmArtifact\\gamejvm\\kotlin-output",
+        "C:\\PG\\s3\\game\\build\\artifacts\\CompiledJvmArtifact\\gamejvm\\resources-output"
+    ],
+    "inputFilesState": {
+        "C:\\PG\\s3\\game\\build\\artifacts\\CompiledJvmArtifact\\gamejvm\\kotlin-output\\META-INF\\game.kotlin_module": "size 36 mtime 2026-11-27T12:06:22.041653Z",
+        "C:\\PG\\s3\\game\\build\\artifacts\\CompiledJvmArtifact\\gamejvm\\kotlin-output\\MainKt.class": "size 2584 mtime 2026-11-27T12:06:22.0406546Z",
+        "C:\\PG\\s3\\game\\build\\artifacts\\CompiledJvmArtifact\\gamejvm\\resources-output\\invaders.png": "size 2021 mtime 2026-11-27T12:03:40.3723488Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\PG\\s3\\game\\build\\tasks\\_game_jarJvm\\game-jvm.jar"
+    ],
+    "outputFilesState": {
+        "C:\\PG\\s3\\game\\build\\tasks\\_game_jarJvm\\game-jvm.jar": "size 3655 mtime 2026-11-27T12:06:22.1877136Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

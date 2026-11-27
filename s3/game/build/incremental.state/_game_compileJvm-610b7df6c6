@@ -1,0 +1,45 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {
+        "java.annotation.processor.generated.dir": "C:\\PG\\s3\\game\\build\\generated\\game\\main\\src\\apt\\java",
+        "jdk.home": "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\extract.cache\\27a5a85f3b-OpenJDK25U-jdk_x64_windows_hotspot_25.0.5.1_2.zip.ef1a1a.d\\jdk-25.0.5.1+2",
+        "jdk.version": "25.0.5.1",
+        "plugins.config": "[]",
+        "target.platforms": "JVM",
+        "task.output.root": "C:\\PG\\s3\\game\\build\\artifacts\\CompiledJvmArtifact\\gamejvm",
+        "toolchains.identifiy": "2.4.20",
+        "user.settings": "{\"kotlin\":{\"compilerVersion\":\"2.4.20\",\"languageVersion\":null,\"apiVersion\":null,\"compileIncrementally\":true,\"allWarningsAsErrors\":false,\"suppressWarnings\":false,\"explicitApi\":\"Disable\",\"debug\":null,\"optimization\":null,\"verbose\":false,\"progressiveMode\":false,\"linkerOptions\":[],\"languageFeatures\":[],\"optIns\":[],\"storeJavaParameterNames\":false,\"freeCompilerArgs\":[],\"compilerPlugins\":[]},\"jvmRelease\":25,\"java\":{\"freeCompilerArgs\":[],\"annotationProcessorOptions\":{},\"compileIncrementally\":false}}"
+    },
+    "inputFiles": [
+        "C:\\PG\\s3\\game\\src",
+        "C:\\PG\\s3\\game\\resources",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\github\\palex65\\CanvasLib-jvm\\1.0.2\\CanvasLib-jvm-1.0.2.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib\\2.4.20\\kotlin-stdlib-2.4.20.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib-jdk8\\1.8.0\\kotlin-stdlib-jdk8-1.8.0.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\annotations\\13.0\\annotations-13.0.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib-jdk7\\1.8.0\\kotlin-stdlib-jdk7-1.8.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\PG\\s3\\game\\resources\\invaders.png": "size 2021 mtime 2026-11-27T12:03:40.3723488Z",
+        "C:\\PG\\s3\\game\\src\\Main.kt": "size 992 mtime 2026-11-27T12:06:16.338Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\github\\palex65\\CanvasLib-jvm\\1.0.2\\CanvasLib-jvm-1.0.2.jar": "size 25718 mtime 2026-10-27T17:12:47.0777944Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\annotations\\13.0\\annotations-13.0.jar": "size 17536 mtime 2026-09-29T08:25:44.6073538Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib-jdk7\\1.8.0\\kotlin-stdlib-jdk7-1.8.0.jar": "size 963 mtime 2026-10-27T17:12:47.346775Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib-jdk8\\1.8.0\\kotlin-stdlib-jdk8-1.8.0.jar": "size 968 mtime 2026-10-27T17:12:47.3711117Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib\\2.4.20\\kotlin-stdlib-2.4.20.jar": "size 1853314 mtime 2026-10-06T08:24:52.0920965Z"
+    },
+    "outputValues": {
+        "jvmCompilerBuildProblems": "[]"
+    },
+    "outputFiles": [
+        "C:\\PG\\s3\\game\\build\\artifacts\\CompiledJvmArtifact\\gamejvm\\kotlin-output",
+        "C:\\PG\\s3\\game\\build\\artifacts\\CompiledJvmArtifact\\gamejvm\\resources-output"
+    ],
+    "outputFilesState": {
+        "C:\\PG\\s3\\game\\build\\artifacts\\CompiledJvmArtifact\\gamejvm\\kotlin-output\\META-INF\\game.kotlin_module": "size 36 mtime 2026-11-27T12:06:22.041653Z",
+        "C:\\PG\\s3\\game\\build\\artifacts\\CompiledJvmArtifact\\gamejvm\\kotlin-output\\MainKt.class": "size 2584 mtime 2026-11-27T12:06:22.0406546Z",
+        "C:\\PG\\s3\\game\\build\\artifacts\\CompiledJvmArtifact\\gamejvm\\resources-output\\invaders.png": "size 2021 mtime 2026-11-27T12:03:40.3723488Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

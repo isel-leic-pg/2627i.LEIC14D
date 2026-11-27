@@ -1,0 +1,63 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {
+        "java.annotation.processor.generated.dir": "C:\\PG\\hero\\hero\\build\\generated\\hero\\main\\src\\apt\\java",
+        "jdk.home": "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\extract.cache\\27a5a85f3b-OpenJDK25U-jdk_x64_windows_hotspot_25.0.5.1_2.zip.ef1a1a.d\\jdk-25.0.5.1+2",
+        "jdk.version": "25.0.5.1",
+        "plugins.config": "[]",
+        "target.platforms": "JVM",
+        "task.output.root": "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm",
+        "toolchains.identifiy": "2.4.20",
+        "user.settings": "{\"kotlin\":{\"compilerVersion\":\"2.4.20\",\"languageVersion\":null,\"apiVersion\":null,\"compileIncrementally\":true,\"allWarningsAsErrors\":false,\"suppressWarnings\":false,\"explicitApi\":\"Disable\",\"debug\":null,\"optimization\":null,\"verbose\":false,\"progressiveMode\":false,\"linkerOptions\":[],\"languageFeatures\":[],\"optIns\":[],\"storeJavaParameterNames\":false,\"freeCompilerArgs\":[],\"compilerPlugins\":[]},\"jvmRelease\":25,\"java\":{\"freeCompilerArgs\":[],\"annotationProcessorOptions\":{},\"compileIncrementally\":false}}"
+    },
+    "inputFiles": [
+        "C:\\PG\\hero\\hero\\src",
+        "C:\\PG\\hero\\hero\\resources",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\github\\palex65\\CanvasLib-jvm\\1.0.2\\CanvasLib-jvm-1.0.2.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib\\2.4.20\\kotlin-stdlib-2.4.20.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib-jdk8\\1.8.0\\kotlin-stdlib-jdk8-1.8.0.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\annotations\\13.0\\annotations-13.0.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib-jdk7\\1.8.0\\kotlin-stdlib-jdk7-1.8.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\PG\\hero\\hero\\resources": "MISSING",
+        "C:\\PG\\hero\\hero\\src\\Actor.kt": "size 822 mtime 2026-11-27T10:44:03.2264547Z",
+        "C:\\PG\\hero\\hero\\src\\Cell.kt": "size 1021 mtime 2026-11-27T10:44:03.2384512Z",
+        "C:\\PG\\hero\\hero\\src\\Grid.kt": "size 345 mtime 2026-11-27T10:44:03.2479621Z",
+        "C:\\PG\\hero\\hero\\src\\Hero.kt": "size 1642 mtime 2026-11-27T10:44:03.2607786Z",
+        "C:\\PG\\hero\\hero\\src\\main1.kt": "size 397 mtime 2026-11-27T10:44:03.270778Z",
+        "C:\\PG\\hero\\hero\\src\\main2.kt": "size 803 mtime 2026-11-27T10:44:03.2823107Z",
+        "C:\\PG\\hero\\hero\\src\\main3.kt": "size 691 mtime 2026-11-27T10:44:03.2935275Z",
+        "C:\\PG\\hero\\hero\\src\\main4.kt": "size 849 mtime 2026-11-27T10:44:03.3058544Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\github\\palex65\\CanvasLib-jvm\\1.0.2\\CanvasLib-jvm-1.0.2.jar": "size 25718 mtime 2026-10-27T17:12:47.0777944Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\annotations\\13.0\\annotations-13.0.jar": "size 17536 mtime 2026-09-29T08:25:44.6073538Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib-jdk7\\1.8.0\\kotlin-stdlib-jdk7-1.8.0.jar": "size 963 mtime 2026-10-27T17:12:47.346775Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib-jdk8\\1.8.0\\kotlin-stdlib-jdk8-1.8.0.jar": "size 968 mtime 2026-10-27T17:12:47.3711117Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib\\2.4.20\\kotlin-stdlib-2.4.20.jar": "size 1853314 mtime 2026-10-06T08:24:52.0920965Z"
+    },
+    "outputValues": {
+        "jvmCompilerBuildProblems": "[]"
+    },
+    "outputFiles": [
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output"
+    ],
+    "outputFilesState": {
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\Actor.class": "size 2631 mtime 2026-11-27T10:45:25.4256396Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\ActorKt.class": "size 1856 mtime 2026-11-27T10:45:25.4266401Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\Anim.class": "size 2057 mtime 2026-11-27T10:45:25.4296392Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\Cell.class": "size 2215 mtime 2026-11-27T10:45:25.4266401Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\CellKt.class": "size 2127 mtime 2026-11-27T10:45:25.4276397Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\Dir.class": "size 2197 mtime 2026-11-27T10:45:25.4276397Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\GridKt.class": "size 1312 mtime 2026-11-27T10:45:25.4286402Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\Hero.class": "size 2647 mtime 2026-11-27T10:45:25.4286402Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\HeroKt$WhenMappings.class": "size 716 mtime 2026-11-27T10:45:25.43064Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\HeroKt.class": "size 2984 mtime 2026-11-27T10:45:25.4296392Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\META-INF\\hero.kotlin_module": "size 97 mtime 2026-11-27T10:45:25.4366403Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\Main1Kt.class": "size 1585 mtime 2026-11-27T10:45:25.43064Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\Main2Kt.class": "size 3034 mtime 2026-11-27T10:45:25.4316399Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\Main3Kt.class": "size 3072 mtime 2026-11-27T10:45:25.4346414Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\Main4Kt.class": "size 3605 mtime 2026-11-27T10:45:25.435641Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

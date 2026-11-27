@@ -1,0 +1,37 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {
+        "inputDirsDestPaths": "[.]",
+        "jarConfig": "{}",
+        "outputJarPath": "C:\\PG\\hero\\hero\\build\\tasks\\_hero_jarJvm\\hero-jvm.jar"
+    },
+    "inputFiles": [
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output"
+    ],
+    "inputFilesState": {
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\Actor.class": "size 2631 mtime 2026-11-27T10:45:25.4256396Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\ActorKt.class": "size 1856 mtime 2026-11-27T10:45:25.4266401Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\Anim.class": "size 2057 mtime 2026-11-27T10:45:25.4296392Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\Cell.class": "size 2215 mtime 2026-11-27T10:45:25.4266401Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\CellKt.class": "size 2127 mtime 2026-11-27T10:45:25.4276397Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\Dir.class": "size 2197 mtime 2026-11-27T10:45:25.4276397Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\GridKt.class": "size 1312 mtime 2026-11-27T10:45:25.4286402Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\Hero.class": "size 2647 mtime 2026-11-27T10:45:25.4286402Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\HeroKt$WhenMappings.class": "size 716 mtime 2026-11-27T10:45:25.43064Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\HeroKt.class": "size 2984 mtime 2026-11-27T10:45:25.4296392Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\META-INF\\hero.kotlin_module": "size 97 mtime 2026-11-27T10:45:25.4366403Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\Main1Kt.class": "size 1585 mtime 2026-11-27T10:45:25.43064Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\Main2Kt.class": "size 3034 mtime 2026-11-27T10:45:25.4316399Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\Main3Kt.class": "size 3072 mtime 2026-11-27T10:45:25.4346414Z",
+        "C:\\PG\\hero\\hero\\build\\artifacts\\CompiledJvmArtifact\\herojvm\\kotlin-output\\Main4Kt.class": "size 3605 mtime 2026-11-27T10:45:25.435641Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\PG\\hero\\hero\\build\\tasks\\_hero_jarJvm\\hero-jvm.jar"
+    ],
+    "outputFilesState": {
+        "C:\\PG\\hero\\hero\\build\\tasks\\_hero_jarJvm\\hero-jvm.jar": "size 19943 mtime 2026-11-27T10:45:25.7742956Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

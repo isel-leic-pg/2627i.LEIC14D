@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\annotations\\13.0\\annotations-13.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\annotations\\13.0\\annotations-13.0.jar": "size 17536 mtime 2026-09-29T08:25:44.6073538Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\PG\\hero\\hero\\build\\ic-cache\\classpath-snapshots\\annotations-13.0.jar-04f7941cc32d3222165d05939fa143917ac864c81871226036d955c9360d2852-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\PG\\hero\\hero\\build\\ic-cache\\classpath-snapshots\\annotations-13.0.jar-04f7941cc32d3222165d05939fa143917ac864c81871226036d955c9360d2852-2.4.20.abi": "size 10404 mtime 2026-11-27T10:45:20.479547Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}
