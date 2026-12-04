@@ -1,0 +1,22 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\PG\\2026-12-04\\funcs\\build\\artifacts\\CompiledJvmArtifact\\funcsjvm\\kotlin-output"
+    ],
+    "inputFilesState": {
+        "C:\\PG\\2026-12-04\\funcs\\build\\artifacts\\CompiledJvmArtifact\\funcsjvm\\kotlin-output\\FuncsKt$countDigits2$1.class": "size 1298 mtime 2026-12-04T12:42:16.2763149Z",
+        "C:\\PG\\2026-12-04\\funcs\\build\\artifacts\\CompiledJvmArtifact\\funcsjvm\\kotlin-output\\FuncsKt$countLetters2$1.class": "size 1301 mtime 2026-12-04T12:42:16.2763149Z",
+        "C:\\PG\\2026-12-04\\funcs\\build\\artifacts\\CompiledJvmArtifact\\funcsjvm\\kotlin-output\\FuncsKt.class": "size 2800 mtime 2026-12-04T12:42:16.2753141Z",
+        "C:\\PG\\2026-12-04\\funcs\\build\\artifacts\\CompiledJvmArtifact\\funcsjvm\\kotlin-output\\META-INF\\funcs.kotlin_module": "size 37 mtime 2026-12-04T12:42:16.2773163Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\PG\\2026-12-04\\funcs\\build\\ic-cache\\classpath-snapshots\\funcsjvm-kotlin-output-d515d26c9d0963433e090732b7854c48aba612086fff2727a3da90fd3a7e5a58-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\PG\\2026-12-04\\funcs\\build\\ic-cache\\classpath-snapshots\\funcsjvm-kotlin-output-d515d26c9d0963433e090732b7854c48aba612086fff2727a3da90fd3a7e5a58-2.4.20.abi": "size 1202 mtime 2026-12-04T12:42:16.4242004Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

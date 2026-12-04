@@ -1,0 +1,39 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {
+        "java.annotation.processor.generated.dir": "C:\\PG\\2026-12-04\\funcs\\build\\generated\\funcs\\main\\src\\apt\\java",
+        "jdk.home": "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\extract.cache\\27a5a85f3b-OpenJDK25U-jdk_x64_windows_hotspot_25.0.5.1_2.zip.ef1a1a.d\\jdk-25.0.5.1+2",
+        "jdk.version": "25.0.5.1",
+        "plugins.config": "[]",
+        "target.platforms": "JVM",
+        "task.output.root": "C:\\PG\\2026-12-04\\funcs\\build\\artifacts\\CompiledJvmArtifact\\funcsjvm",
+        "toolchains.identifiy": "2.4.20",
+        "user.settings": "{\"kotlin\":{\"compilerVersion\":\"2.4.20\",\"languageVersion\":null,\"apiVersion\":null,\"compileIncrementally\":true,\"allWarningsAsErrors\":false,\"suppressWarnings\":false,\"explicitApi\":\"Disable\",\"debug\":null,\"optimization\":null,\"verbose\":false,\"progressiveMode\":false,\"linkerOptions\":[],\"languageFeatures\":[],\"optIns\":[],\"storeJavaParameterNames\":false,\"freeCompilerArgs\":[],\"compilerPlugins\":[]},\"jvmRelease\":25,\"java\":{\"freeCompilerArgs\":[],\"annotationProcessorOptions\":{},\"compileIncrementally\":false}}"
+    },
+    "inputFiles": [
+        "C:\\PG\\2026-12-04\\funcs\\src",
+        "C:\\PG\\2026-12-04\\funcs\\resources",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib\\2.4.20\\kotlin-stdlib-2.4.20.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\annotations\\13.0\\annotations-13.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\PG\\2026-12-04\\funcs\\resources": "MISSING",
+        "C:\\PG\\2026-12-04\\funcs\\src\\funcs.kt": "size 966 mtime 2026-12-04T12:42:10.71Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\annotations\\13.0\\annotations-13.0.jar": "size 17536 mtime 2026-09-29T08:25:44.6073538Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib\\2.4.20\\kotlin-stdlib-2.4.20.jar": "size 1853314 mtime 2026-10-06T08:24:52.0920965Z"
+    },
+    "outputValues": {
+        "jvmCompilerBuildProblems": "[]"
+    },
+    "outputFiles": [
+        "C:\\PG\\2026-12-04\\funcs\\build\\artifacts\\CompiledJvmArtifact\\funcsjvm\\kotlin-output"
+    ],
+    "outputFilesState": {
+        "C:\\PG\\2026-12-04\\funcs\\build\\artifacts\\CompiledJvmArtifact\\funcsjvm\\kotlin-output\\FuncsKt$countDigits2$1.class": "size 1298 mtime 2026-12-04T12:42:16.2763149Z",
+        "C:\\PG\\2026-12-04\\funcs\\build\\artifacts\\CompiledJvmArtifact\\funcsjvm\\kotlin-output\\FuncsKt$countLetters2$1.class": "size 1301 mtime 2026-12-04T12:42:16.2763149Z",
+        "C:\\PG\\2026-12-04\\funcs\\build\\artifacts\\CompiledJvmArtifact\\funcsjvm\\kotlin-output\\FuncsKt.class": "size 2800 mtime 2026-12-04T12:42:16.2753141Z",
+        "C:\\PG\\2026-12-04\\funcs\\build\\artifacts\\CompiledJvmArtifact\\funcsjvm\\kotlin-output\\META-INF\\funcs.kotlin_module": "size 37 mtime 2026-12-04T12:42:16.2773163Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

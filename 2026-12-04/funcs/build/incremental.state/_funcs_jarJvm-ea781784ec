@@ -1,0 +1,26 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {
+        "inputDirsDestPaths": "[.]",
+        "jarConfig": "{}",
+        "outputJarPath": "C:\\PG\\2026-12-04\\funcs\\build\\tasks\\_funcs_jarJvm\\funcs-jvm.jar"
+    },
+    "inputFiles": [
+        "C:\\PG\\2026-12-04\\funcs\\build\\artifacts\\CompiledJvmArtifact\\funcsjvm\\kotlin-output"
+    ],
+    "inputFilesState": {
+        "C:\\PG\\2026-12-04\\funcs\\build\\artifacts\\CompiledJvmArtifact\\funcsjvm\\kotlin-output\\FuncsKt$countDigits2$1.class": "size 1298 mtime 2026-12-04T12:42:16.2763149Z",
+        "C:\\PG\\2026-12-04\\funcs\\build\\artifacts\\CompiledJvmArtifact\\funcsjvm\\kotlin-output\\FuncsKt$countLetters2$1.class": "size 1301 mtime 2026-12-04T12:42:16.2763149Z",
+        "C:\\PG\\2026-12-04\\funcs\\build\\artifacts\\CompiledJvmArtifact\\funcsjvm\\kotlin-output\\FuncsKt.class": "size 2800 mtime 2026-12-04T12:42:16.2753141Z",
+        "C:\\PG\\2026-12-04\\funcs\\build\\artifacts\\CompiledJvmArtifact\\funcsjvm\\kotlin-output\\META-INF\\funcs.kotlin_module": "size 37 mtime 2026-12-04T12:42:16.2773163Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\PG\\2026-12-04\\funcs\\build\\tasks\\_funcs_jarJvm\\funcs-jvm.jar"
+    ],
+    "outputFilesState": {
+        "C:\\PG\\2026-12-04\\funcs\\build\\tasks\\_funcs_jarJvm\\funcs-jvm.jar": "size 3847 mtime 2026-12-04T12:42:16.4131978Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

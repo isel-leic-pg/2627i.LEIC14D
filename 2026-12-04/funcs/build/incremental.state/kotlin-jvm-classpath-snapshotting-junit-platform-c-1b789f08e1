@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\junit\\platform\\junit-platform-commons\\1.10.1\\junit-platform-commons-1.10.1.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\junit\\platform\\junit-platform-commons\\1.10.1\\junit-platform-commons-1.10.1.jar": "size 106265 mtime 2026-09-29T08:25:44.9001171Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\PG\\2026-12-04\\funcs\\build\\ic-cache\\classpath-snapshots\\junit-platform-commons-1.10.1.jar-f54e11e5d397e0d14a0b820743ca27b4ae71d25f94f8d00234f7e6bece50ef31-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\PG\\2026-12-04\\funcs\\build\\ic-cache\\classpath-snapshots\\junit-platform-commons-1.10.1.jar-f54e11e5d397e0d14a0b820743ca27b4ae71d25f94f8d00234f7e6bece50ef31-2.4.20.abi": "size 11725 mtime 2026-12-04T09:53:12.7165875Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}
