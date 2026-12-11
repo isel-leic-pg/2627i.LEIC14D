@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.15.0",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib\\2.5.0\\kotlin-stdlib-2.5.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib\\2.5.0\\kotlin-stdlib-2.5.0.jar": "size 1906666 mtime 2026-12-11T11:53:19.3502202Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\PG\\2026-12-11\\ficha04-2526\\build\\ic-cache\\classpath-snapshots\\kotlin-stdlib-2.5.0.jar-919b298e4ece0998bed3182fd5503e20559b5a8fd20c60d09184ff80077a3304-2.5.0.abi"
+    ],
+    "outputFilesState": {
+        "C:\\PG\\2026-12-11\\ficha04-2526\\build\\ic-cache\\classpath-snapshots\\kotlin-stdlib-2.5.0.jar-919b298e4ece0998bed3182fd5503e20559b5a8fd20c60d09184ff80077a3304-2.5.0.abi": "size 284211 mtime 2026-12-11T11:53:27.824214Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

@@ -1,0 +1,39 @@
+{
+    "codeVersion": "0.15.0",
+    "inputValues": {},
+    "inputFiles": [],
+    "inputFilesState": {},
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-build-tools-impl\\2.5.0\\kotlin-build-tools-impl-2.5.0.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-build-tools-api\\2.5.0\\kotlin-build-tools-api-2.5.0.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib\\2.5.0\\kotlin-stdlib-2.5.0.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-build-tools-cri-impl\\2.5.0\\kotlin-build-tools-cri-impl-2.5.0.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-tooling-core\\2.5.0\\kotlin-tooling-core-2.5.0.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-compiler-embeddable\\2.5.0\\kotlin-compiler-embeddable-2.5.0.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-compiler-runner\\2.5.0\\kotlin-compiler-runner-2.5.0.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\typescript-export-standalone-embeddable\\2.5.0\\typescript-export-standalone-embeddable-2.5.0.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\annotations\\23.0.0\\annotations-23.0.0.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-reflect\\1.6.10\\kotlin-reflect-1.6.10.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-daemon-embeddable\\2.5.0\\kotlin-daemon-embeddable-2.5.0.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlinx\\kotlinx-coroutines-core-jvm\\1.8.0\\kotlinx-coroutines-core-jvm-1.8.0.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-daemon-client\\2.5.0\\kotlin-daemon-client-2.5.0.jar"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\annotations\\23.0.0\\annotations-23.0.0.jar": "size 29371 mtime 2026-09-29T08:30:50.0958914Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-build-tools-api\\2.5.0\\kotlin-build-tools-api-2.5.0.jar": "size 575956 mtime 2026-12-11T11:53:20.9232181Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-build-tools-cri-impl\\2.5.0\\kotlin-build-tools-cri-impl-2.5.0.jar": "size 577539 mtime 2026-12-11T11:53:21.031582Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-build-tools-impl\\2.5.0\\kotlin-build-tools-impl-2.5.0.jar": "size 6968393 mtime 2026-12-11T11:53:24.0582886Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-compiler-embeddable\\2.5.0\\kotlin-compiler-embeddable-2.5.0.jar": "size 59197151 mtime 2026-12-11T11:53:26.9853806Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-compiler-runner\\2.5.0\\kotlin-compiler-runner-2.5.0.jar": "size 20340 mtime 2026-12-11T11:53:20.2727256Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-daemon-client\\2.5.0\\kotlin-daemon-client-2.5.0.jar": "size 249707 mtime 2026-12-11T11:53:19.4522285Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-daemon-embeddable\\2.5.0\\kotlin-daemon-embeddable-2.5.0.jar": "size 372674 mtime 2026-12-11T11:53:20.1480332Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-reflect\\1.6.10\\kotlin-reflect-1.6.10.jar": "size 3038560 mtime 2026-09-29T08:30:49.864515Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib\\2.5.0\\kotlin-stdlib-2.5.0.jar": "size 1906666 mtime 2026-12-11T11:53:19.3502202Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-tooling-core\\2.5.0\\kotlin-tooling-core-2.5.0.jar": "size 89529 mtime 2026-12-11T11:53:20.024462Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\typescript-export-standalone-embeddable\\2.5.0\\typescript-export-standalone-embeddable-2.5.0.jar": "size 11378167 mtime 2026-12-11T11:53:24.6880039Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlinx\\kotlinx-coroutines-core-jvm\\1.8.0\\kotlinx-coroutines-core-jvm-1.8.0.jar": "size 1548360 mtime 2026-09-29T08:30:49.6258534Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

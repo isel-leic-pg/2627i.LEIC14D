@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.15.0",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-test-junit5\\2.5.0\\kotlin-test-junit5-2.5.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-test-junit5\\2.5.0\\kotlin-test-junit5-2.5.0.jar": "size 5042 mtime 2026-12-11T11:53:20.4556115Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\PG\\2026-12-11\\ficha04-2526\\build\\ic-cache\\classpath-snapshots\\kotlin-test-junit5-2.5.0.jar-e33c5148efab0d89fd5a4a07e0b3c776942ef8832a5264e4a1592c120b3913ee-2.5.0.abi"
+    ],
+    "outputFilesState": {
+        "C:\\PG\\2026-12-11\\ficha04-2526\\build\\ic-cache\\classpath-snapshots\\kotlin-test-junit5-2.5.0.jar-e33c5148efab0d89fd5a4a07e0b3c776942ef8832a5264e4a1592c120b3913ee-2.5.0.abi": "size 834 mtime 2026-12-11T11:53:31.3665811Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

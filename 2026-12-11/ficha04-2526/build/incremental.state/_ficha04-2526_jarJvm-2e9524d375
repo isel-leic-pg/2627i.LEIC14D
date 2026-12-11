@@ -1,0 +1,27 @@
+{
+    "codeVersion": "0.15.0",
+    "inputValues": {
+        "inputDirsDestPaths": "[.]",
+        "jarConfig": "{\"mainClassFqn\":\"MainKt\"}",
+        "outputJarPath": "C:\\PG\\2026-12-11\\ficha04-2526\\build\\tasks\\_ficha04-2526_jarJvm\\ficha04-2526-jvm.jar"
+    },
+    "inputFiles": [
+        "C:\\PG\\2026-12-11\\ficha04-2526\\build\\artifacts\\CompiledJvmArtifact\\ficha04-2526jvm\\kotlin-output"
+    ],
+    "inputFilesState": {
+        "C:\\PG\\2026-12-11\\ficha04-2526\\build\\artifacts\\CompiledJvmArtifact\\ficha04-2526jvm\\kotlin-output\\Card.class": "size 2520 mtime 2026-12-11T12:47:30.531337Z",
+        "C:\\PG\\2026-12-11\\ficha04-2526\\build\\artifacts\\CompiledJvmArtifact\\ficha04-2526jvm\\kotlin-output\\META-INF\\ficha04-2526.kotlin_module": "size 46 mtime 2026-12-11T12:49:23.2792634Z",
+        "C:\\PG\\2026-12-11\\ficha04-2526\\build\\artifacts\\CompiledJvmArtifact\\ficha04-2526jvm\\kotlin-output\\MainKt.class": "size 4407 mtime 2026-12-11T12:47:30.531337Z",
+        "C:\\PG\\2026-12-11\\ficha04-2526\\build\\artifacts\\CompiledJvmArtifact\\ficha04-2526jvm\\kotlin-output\\MyListKt.class": "size 1082 mtime 2026-12-11T12:49:23.2783658Z",
+        "C:\\PG\\2026-12-11\\ficha04-2526\\build\\artifacts\\CompiledJvmArtifact\\ficha04-2526jvm\\kotlin-output\\Suit.class": "size 1883 mtime 2026-12-11T12:47:30.5303378Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\PG\\2026-12-11\\ficha04-2526\\build\\tasks\\_ficha04-2526_jarJvm\\ficha04-2526-jvm.jar"
+    ],
+    "outputFilesState": {
+        "C:\\PG\\2026-12-11\\ficha04-2526\\build\\tasks\\_ficha04-2526_jarJvm\\ficha04-2526-jvm.jar": "size 6530 mtime 2026-12-11T12:49:23.4230119Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

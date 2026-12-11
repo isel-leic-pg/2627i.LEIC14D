@@ -1,0 +1,23 @@
+{
+    "codeVersion": "0.15.0",
+    "inputValues": {
+        "junit-listeners-classpath": "amper-junit-listeners-jvm.jar\namper-junit-event-protocol-jvm.jar\nkotlin-stdlib-2.4.21.jar\nannotations-13.0.jar"
+    },
+    "inputFiles": [],
+    "inputFilesState": {},
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\PG\\2026-12-11\\ficha04-2526\\build\\temp\\amper-junit-listeners\\amper-junit-listeners-jvm.jar",
+        "C:\\PG\\2026-12-11\\ficha04-2526\\build\\temp\\amper-junit-listeners\\amper-junit-event-protocol-jvm.jar",
+        "C:\\PG\\2026-12-11\\ficha04-2526\\build\\temp\\amper-junit-listeners\\kotlin-stdlib-2.4.21.jar",
+        "C:\\PG\\2026-12-11\\ficha04-2526\\build\\temp\\amper-junit-listeners\\annotations-13.0.jar"
+    ],
+    "outputFilesState": {
+        "C:\\PG\\2026-12-11\\ficha04-2526\\build\\temp\\amper-junit-listeners\\amper-junit-event-protocol-jvm.jar": "size 64856 mtime 2026-12-11T11:53:32.2345768Z",
+        "C:\\PG\\2026-12-11\\ficha04-2526\\build\\temp\\amper-junit-listeners\\amper-junit-listeners-jvm.jar": "size 17354 mtime 2026-12-11T11:53:32.2325795Z",
+        "C:\\PG\\2026-12-11\\ficha04-2526\\build\\temp\\amper-junit-listeners\\annotations-13.0.jar": "size 17536 mtime 2026-12-11T11:53:32.2476201Z",
+        "C:\\PG\\2026-12-11\\ficha04-2526\\build\\temp\\amper-junit-listeners\\kotlin-stdlib-2.4.21.jar": "size 1853315 mtime 2026-12-11T11:53:32.24665Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

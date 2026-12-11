@@ -1,0 +1,45 @@
+{
+    "codeVersion": "0.15.0",
+    "inputValues": {
+        "dependencies": "org.jetbrains.kotlin:kotlin-stdlib:2.5.0|org.jetbrains.kotlin:kotlin-test-junit5:2.5.0|org.jetbrains.kotlin:kotlin-stdlib:2.5.0|org.jetbrains.kotlin:kotlin-test-junit5:2.5.0",
+        "excludedDependencies": "",
+        "repositories": "https://repo1.maven.org/maven2|https://maven.google.com",
+        "resolveNativeTarget": "",
+        "resolvePlatform": "jvm",
+        "resolveWasmTarget": "",
+        "userCacheRoot": "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin"
+    },
+    "inputFiles": [],
+    "inputFilesState": {},
+    "outputValues": {
+        "serializedOutput": "{\"compileClasspath\":[\"C:\\\\Users\\\\luis.damas\\\\AppData\\\\Local\\\\JetBrains\\\\Kotlin\\\\.m2.cache\\\\org\\\\jetbrains\\\\kotlin\\\\kotlin-stdlib\\\\2.5.0\\\\kotlin-stdlib-2.5.0.jar\",\"C:\\\\Users\\\\luis.damas\\\\AppData\\\\Local\\\\JetBrains\\\\Kotlin\\\\.m2.cache\\\\org\\\\jetbrains\\\\kotlin\\\\kotlin-test-junit5\\\\2.5.0\\\\kotlin-test-junit5-2.5.0.jar\",\"C:\\\\Users\\\\luis.damas\\\\AppData\\\\Local\\\\JetBrains\\\\Kotlin\\\\.m2.cache\\\\org\\\\jetbrains\\\\annotations\\\\13.0\\\\annotations-13.0.jar\",\"C:\\\\Users\\\\luis.damas\\\\AppData\\\\Local\\\\JetBrains\\\\Kotlin\\\\.m2.cache\\\\org\\\\jetbrains\\\\kotlin\\\\kotlin-test\\\\2.5.0\\\\kotlin-test-2.5.0.jar\",\"C:\\\\Users\\\\luis.damas\\\\AppData\\\\Local\\\\JetBrains\\\\Kotlin\\\\.m2.cache\\\\org\\\\junit\\\\jupiter\\\\junit-jupiter-api\\\\5.10.1\\\\junit-jupiter-api-5.10.1.jar\",\"C:\\\\Users\\\\luis.damas\\\\AppData\\\\Local\\\\JetBrains\\\\Kotlin\\\\.m2.cache\\\\org\\\\opentest4j\\\\opentest4j\\\\1.3.0\\\\opentest4j-1.3.0.jar\",\"C:\\\\Users\\\\luis.damas\\\\AppData\\\\Local\\\\JetBrains\\\\Kotlin\\\\.m2.cache\\\\org\\\\junit\\\\platform\\\\junit-platform-commons\\\\1.10.1\\\\junit-platform-commons-1.10.1.jar\",\"C:\\\\Users\\\\luis.damas\\\\AppData\\\\Local\\\\JetBrains\\\\Kotlin\\\\.m2.cache\\\\org\\\\apiguardian\\\\apiguardian-api\\\\1.1.2\\\\apiguardian-api-1.1.2.jar\"],\"runtimeClasspath\":[\"C:\\\\Users\\\\luis.damas\\\\AppData\\\\Local\\\\JetBrains\\\\Kotlin\\\\.m2.cache\\\\org\\\\jetbrains\\\\kotlin\\\\kotlin-stdlib\\\\2.5.0\\\\kotlin-stdlib-2.5.0.jar\",\"C:\\\\Users\\\\luis.damas\\\\AppData\\\\Local\\\\JetBrains\\\\Kotlin\\\\.m2.cache\\\\org\\\\jetbrains\\\\kotlin\\\\kotlin-test-junit5\\\\2.5.0\\\\kotlin-test-junit5-2.5.0.jar\",\"C:\\\\Users\\\\luis.damas\\\\AppData\\\\Local\\\\JetBrains\\\\Kotlin\\\\.m2.cache\\\\org\\\\jetbrains\\\\annotations\\\\13.0\\\\annotations-13.0.jar\",\"C:\\\\Users\\\\luis.damas\\\\AppData\\\\Local\\\\JetBrains\\\\Kotlin\\\\.m2.cache\\\\org\\\\jetbrains\\\\kotlin\\\\kotlin-test\\\\2.5.0\\\\kotlin-test-2.5.0.jar\",\"C:\\\\Users\\\\luis.damas\\\\AppData\\\\Local\\\\JetBrains\\\\Kotlin\\\\.m2.cache\\\\org\\\\junit\\\\jupiter\\\\junit-jupiter-engine\\\\5.10.1\\\\junit-jupiter-engine-5.10.1.jar\",\"C:\\\\Users\\\\luis.damas\\\\AppData\\\\Local\\\\JetBrains\\\\Kotlin\\\\.m2.cache\\\\org\\\\junit\\\\platform\\\\junit-platform-launcher\\\\1.10.1\\\\junit-platform-launcher-1.10.1.jar\",\"C:\\\\Users\\\\luis.damas\\\\AppData\\\\Local\\\\JetBrains\\\\Kotlin\\\\.m2.cache\\\\org\\\\junit\\\\platform\\\\junit-platform-engine\\\\1.10.1\\\\junit-platform-engine-1.10.1.jar\",\"C:\\\\Users\\\\luis.damas\\\\AppData\\\\Local\\\\JetBrains\\\\Kotlin\\\\.m2.cache\\\\org\\\\junit\\\\jupiter\\\\junit-jupiter-api\\\\5.10.1\\\\junit-jupiter-api-5.10.1.jar\",\"C:\\\\Users\\\\luis.damas\\\\AppData\\\\Local\\\\JetBrains\\\\Kotlin\\\\.m2.cache\\\\org\\\\opentest4j\\\\opentest4j\\\\1.3.0\\\\opentest4j-1.3.0.jar\",\"C:\\\\Users\\\\luis.damas\\\\AppData\\\\Local\\\\JetBrains\\\\Kotlin\\\\.m2.cache\\\\org\\\\junit\\\\platform\\\\junit-platform-commons\\\\1.10.1\\\\junit-platform-commons-1.10.1.jar\"],\"coordinateOverridesForPublishing\":{}}"
+    },
+    "outputFiles": [
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\apiguardian\\apiguardian-api\\1.1.2\\apiguardian-api-1.1.2.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\annotations\\13.0\\annotations-13.0.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib\\2.5.0\\kotlin-stdlib-2.5.0.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-test-junit5\\2.5.0\\kotlin-test-junit5-2.5.0.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-test\\2.5.0\\kotlin-test-2.5.0.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\junit\\jupiter\\junit-jupiter-api\\5.10.1\\junit-jupiter-api-5.10.1.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\junit\\jupiter\\junit-jupiter-engine\\5.10.1\\junit-jupiter-engine-5.10.1.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\junit\\platform\\junit-platform-commons\\1.10.1\\junit-platform-commons-1.10.1.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\junit\\platform\\junit-platform-engine\\1.10.1\\junit-platform-engine-1.10.1.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\junit\\platform\\junit-platform-launcher\\1.10.1\\junit-platform-launcher-1.10.1.jar",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\opentest4j\\opentest4j\\1.3.0\\opentest4j-1.3.0.jar"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\apiguardian\\apiguardian-api\\1.1.2\\apiguardian-api-1.1.2.jar": "size 6806 mtime 2026-09-29T08:25:44.9011181Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\annotations\\13.0\\annotations-13.0.jar": "size 17536 mtime 2026-09-29T08:25:44.6073538Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib\\2.5.0\\kotlin-stdlib-2.5.0.jar": "size 1906666 mtime 2026-12-11T11:53:19.3502202Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-test-junit5\\2.5.0\\kotlin-test-junit5-2.5.0.jar": "size 5042 mtime 2026-12-11T11:53:20.4556115Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-test\\2.5.0\\kotlin-test-2.5.0.jar": "size 182260 mtime 2026-12-11T11:53:20.7656854Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\junit\\jupiter\\junit-jupiter-api\\5.10.1\\junit-jupiter-api-5.10.1.jar": "size 210958 mtime 2026-09-29T08:25:44.9011181Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\junit\\jupiter\\junit-jupiter-engine\\5.10.1\\junit-jupiter-engine-5.10.1.jar": "size 244694 mtime 2026-09-29T08:25:44.9051147Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\junit\\platform\\junit-platform-commons\\1.10.1\\junit-platform-commons-1.10.1.jar": "size 106265 mtime 2026-09-29T08:25:44.9001171Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\junit\\platform\\junit-platform-engine\\1.10.1\\junit-platform-engine-1.10.1.jar": "size 204822 mtime 2026-09-29T08:25:44.9021176Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\junit\\platform\\junit-platform-launcher\\1.10.1\\junit-platform-launcher-1.10.1.jar": "size 183803 mtime 2026-09-29T08:25:44.9021176Z",
+        "C:\\Users\\luis.damas\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\opentest4j\\opentest4j\\1.3.0\\opentest4j-1.3.0.jar": "size 14304 mtime 2026-09-29T08:25:44.9001171Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}
